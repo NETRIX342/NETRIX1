@@ -1,0 +1,6 @@
+
+./gradlew: line 1: /gradle/wrapper/gradle-wrapper.properties: No such file or directory
+
+
+Build failed :|
+Step 3 script `Clean project` exited with status code 127
